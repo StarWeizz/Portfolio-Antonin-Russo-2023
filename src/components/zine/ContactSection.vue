@@ -46,9 +46,9 @@ async function copyEmail() {
 </template>
 
 <style scoped>
-.contact { margin-top: 110px; padding-top: 28px; border-top: 2px solid var(--ink); display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 24px 40px; align-items: end; scroll-margin-top: 24px; }
+.contact { margin-top: 110px; padding-top: 28px; border-top: 2px solid var(--ink); display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 24px 40px; align-items: end; scroll-margin-top: 84px; }
 h2 { margin: 0; font-family: var(--disp); text-transform: uppercase; color: var(--ink); font-size: clamp(56px, 10vw, 150px); font-weight: 900; font-stretch: 62%; line-height: .82; }
-h2 em { font-style: italic; font-weight: 300; font-stretch: 140%; color: var(--accent); mix-blend-mode: multiply; }
+h2 em { font-style: italic; font-weight: 300; font-stretch: 140%; color: var(--accent); }
 .pitch { margin: 22px 0 0; max-width: 44ch; font-size: 18px; }
 .mail { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 14px; margin: 14px 0 0; }
 .mail a { font-family: var(--disp); font-weight: 700; font-stretch: 90%; font-size: 22px; color: var(--ink); text-decoration-color: var(--accent); text-underline-offset: 4px; }

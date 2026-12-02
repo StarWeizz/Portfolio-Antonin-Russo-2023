@@ -14,7 +14,7 @@ defineProps({
 </template>
 
 <style scoped>
-.rub { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; margin: 96px 0 30px; scroll-margin-top: 24px; }
+.rub { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; margin: 96px 0 30px; scroll-margin-top: 84px; }
 h2 {
   margin: 0; font-family: var(--disp); color: var(--ink); text-transform: uppercase; line-height: .85;
   font-size: clamp(48px, 8vw, 110px); font-weight: 800; font-stretch: 72%;
